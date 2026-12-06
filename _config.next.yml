@@ -19,7 +19,7 @@ minify: false
 # Define custom file paths.
 # Create your custom files in site directory `source/_data` and uncomment needed files below.
 custom_file_path:
-  #head: source/_data/head.njk
+  head: source/_includes/head.njk
   #header: source/_data/header.njk
   #sidebar: source/_data/sidebar.njk
   #postMeta: source/_data/post-meta.njk
@@ -50,9 +50,9 @@ darkmode: true
 # ---------------------------------------------------------------
 
 favicon:
-  small: //gravatar.com/avatar/e8050a565f388a2d35b46a8ed2aa0147?s=16
-  medium: //gravatar.com/avatar/e8050a565f388a2d35b46a8ed2aa0147?s=32
-  apple_touch_icon: //gravatar.com/avatar/e8050a565f388a2d35b46a8ed2aa0147?s=180
+  small: /images/favicon-16x16.png
+  medium: /images/favicon-32x32.png
+  apple_touch_icon: /images/apple-touch-icon.png
   safari_pinned_tab:
   #android_manifest: /manifest.json
 
