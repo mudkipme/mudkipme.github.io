@@ -44,7 +44,7 @@ date: 2026-05-30 00:46:52
 
 ## Gaming Software
 
-- Frontend: [Cocoon](https://github.com/inssekt/CocoonFE)
+- Frontend: [Cocoon](https://github.com/inssekt/CocoonFE) and [ES-DE](https://es-de.org/)
 - Emulators
   - **3DS**: [Azahar](https://azahar-emu.org/)
   - **Wii U**: [CEMU](https://cemu.info/)
@@ -67,11 +67,7 @@ date: 2026-05-30 00:46:52
 - **Note-Taking**: [Obsidian](https://obsidian.md/) and [Moe Memos](https://memos.moe/)
 - **IDEs**: [Zed](https://zed.dev/), Visual Studio Code, Xcode and Android Studio
 - **Git Services**: [Forgejo](https://forgejo.org/) and GitHub
-- Terminals
-    - **Linux**: [Konsole](https://konsole.kde.org/)
-    - **macOS**: [Ghostty](https://ghostty.org/)
-    - **Android**: [Termux](https://f-droid.org/en/packages/com.termux/)
-    - **iOS**: [ShellFish](https://shellfishapp.com/)
+- **Terminal**: [Herdr](https://herdr.dev/), [Konsole](https://konsole.kde.org/), [Ghostty](https://ghostty.org/) and [ShellFish](https://shellfishapp.com/)
 - Password Manager
 	- **Self-hosted**: [Vaultwarden](https://github.com/dani-garcia/vaultwarden)
 	- **Client**: [Bitwarden](https://bitwarden.com/)
@@ -129,5 +125,5 @@ date: 2026-05-30 00:46:52
 - **Photo Management**: [Immich](https://immich.app/)
 - **Image Clipper**: [Oxibooru](https://github.com/liamw1/oxibooru) and [Maibooru](https://maibooru.carmel.works)
 - Artificial Intelligence
-	- **Models**: DeepSeek, GPT and Gemini
+	- **Models**: Gemini, DeepSeek, GPT and Qwen
 	- **Agents**: Antigravity, Codex, [T3 Code](https://t3.codes/) and [Carmel Agent](https://agent.carmel.works/)
